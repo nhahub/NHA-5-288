@@ -1,0 +1,68 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Large raw data dumps (keep structured samples)
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+data/departments/
+data/raw_snapshots/
+data/observation_history/
+data/manifests/
+
+# dbt artifacts
+target/
+dbt_packages/
+dbt_modules/
+
+# Logs & Databases
+logs/
+*.log
+*.duckdb
+*.duckdb.*
+*.duckdb.wal
+*.duckdb.tmp
+dwh/*.duckdb
+dwh/archive/
+data_collection/dwh/*.duckdb
+data_collection/dwh/archive/
+data_collection/data/local_bronze/
+data_collection/data/local_silver/
+data_collection/data/local_gold/
+data/local_bronze/
+data/local_silver/
+data/local_gold/
+airflow/
+audit_outputs/
+.system_generated/
+
+# Daily raw snapshots & large observation dumps
+data/raw_snapshots/
+data/observation_history/
+data/manifests/
+
+# OS
+.DS_Store
+Thumbs.db
